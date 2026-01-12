@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>MediCare Hospital</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+<div th:replace="fragments/navbar :: body"></div>
+
+<!-- Hero Section -->
+<section class="bg-light py-5">
+    <div class="container text-center">
+        <h1 class="fw-bold text-primary">Your Health, Our Priority</h1>
+        <p class="lead">Trusted Medical Care for You & Your Family</p>
+        <a href="/contact" class="btn btn-primary btn-lg">Book Appointment</a>
+    </div>
+</section>
+
+<!-- Services -->
+<section class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-4">Our Services</h2>
+        <div class="row text-center">
+            <div class="col-md-4">
+                <h4>🩺 General Checkup</h4>
+                <p>Regular health checkups by expert doctors.</p>
+            </div>
+            <div class="col-md-4">
+                <h4>❤️ Cardiology</h4>
+                <p>Advanced heart care & diagnostics.</p>
+            </div>
+            <div class="col-md-4">
+                <h4>🧠 Neurology</h4>
+                <p>Specialized brain & nerve treatments.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div th:replace="fragments/footer :: body"></div>
+
+</body>
+</html>
